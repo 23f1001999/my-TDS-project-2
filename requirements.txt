@@ -1,0 +1,10 @@
+fastapi
+aiofiles
+black
+uvicorn[standard]
+gunicorn
+python-multipart
+openai
+python-dotenv
+requests
+# google-generativeai : Add only if using Gemini
